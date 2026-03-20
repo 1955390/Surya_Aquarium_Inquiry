@@ -150,7 +150,7 @@ Time: {date_time}
         """
 
         customer_message = f"""
-Dear {name}Ji,
+Dear {name} Ji,
 
 ✅ Your request has been successfully received.
 
